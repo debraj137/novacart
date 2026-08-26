@@ -42,7 +42,9 @@ export function AppProvider({children}){
         }
     };
 
-    useEffect(()=>{checkUserAuth()},[])
+    useEffect(()=>{
+        checkUserAuth()
+    },[])
 
     const value = {
         user, setUser, isAuthenticated, isLoading, checkUserAuth, logout
