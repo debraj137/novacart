@@ -29,7 +29,7 @@ function Login() {
 
     try {
       const response =  await loginUser(formData);
-      console.log("LOGIN RESPONSE:", response);
+     
       if (!response?.success) {
         throw new Error(response?.message || "Login failed");
       }
